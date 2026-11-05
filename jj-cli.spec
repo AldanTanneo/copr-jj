@@ -1,5 +1,5 @@
 Name:           jj-cli
-Version:        0.46.0
+Version:        0.47.1
 Release:        1%{?dist}
 Summary:        A Git-compatible VCS that is both simple and powerful
 
